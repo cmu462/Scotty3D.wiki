@@ -18,10 +18,34 @@ To facilitate user interaction, as well as global mesh processing operations (de
 ![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEdgeFlip.svg)
 
 *   `HalfedgeMesh::splitEdge` - should return the inserted vertex
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEdgeSplit.svg)
+
 *   `HalfedgeMesh::collapseEdge` - should return the new vertex, corresponding to the collapsed edge
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEdgeCollapse.svg)
+
 *   `HalfedgeMesh::collapseFace` - should return the new vertex, corresponding to the collapsed face
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DFaceCollapse.svg)
+
 *   `HalfedgeMesh::eraseVertex` - should return the new face, corresponding to the faces originally containing the vertex
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEraseVertex.svg)
+
 *   `HalfedgeMesh::eraseEdge` - should return the new face, corresponding to the faces originally containing the edge
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEraseEdge.svg)
+
 *   `HalfedgeMesh::bevelVertex` - should return the new face, corresponding to the beveled vertex
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DVertexBevel.svg)
+
 *   `HalfedgeMesh::bevelEdge` - should return the new face, corresponding to the beveled edge
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEdgeBevel.svg)
+
 *   `HalfedgeMesh::bevelFace` - should return the new, inset face
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DFaceBevel.svg)
+
