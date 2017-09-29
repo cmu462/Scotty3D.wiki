@@ -1,3 +1,5 @@
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DLinearSubdivision.jpg)
+
 Unlike most other global remeshing operations, linear (and Catmull-Clark) subdivision will proceed by completely replacing the original halfedge mesh with a new one. The high-level procedure is:
 
 1.  Generate a list of vertex positions for the new mesh.
