@@ -14,6 +14,7 @@ The reason for setting all the pointers (and not just the ones that changed) is 
 To facilitate user interaction, as well as global mesh processing operations (described below), local mesh operations should return the following values when possible. If the specified values are not available, you should think about a reasonable alternative value to return. First and foremost, _the program should not crash!_ So for instance, you should not return a pointer to an element that was deleted. Second, you should try as much as possible to return a value related to the argument. For instance, if the user asks to flip an edge `e` that cannot be flipped (e.g., a boundary edge), the most natural solution would be to simply return `e`. Likewise, if the user asks to erase an edge `e` that cannot be erased, a natural return value might be an adjacent (non-boundary) face. Etc.
 
 *   `HalfedgeMesh::flipEdge` - should return the edge that was flipped
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DEdgeFlip.svg)
 *   `HalfedgeMesh::splitEdge` - should return the inserted vertex
 *   `HalfedgeMesh::collapseEdge` - should return the new vertex, corresponding to the collapsed edge
 *   `HalfedgeMesh::collapseFace` - should return the new vertex, corresponding to the collapsed face
