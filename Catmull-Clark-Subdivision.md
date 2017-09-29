@@ -17,3 +17,5 @@ In other words, the new vertex positions are an "average of averages." (Note tha
 Apart from changing the way vertex positions are computed, there should be no difference in your implementation of linear and Catmull-Clark subdivision.
 
 This step should be implemented in the method `HalfedgeMesh::computeCatmullClarkPositions` in `meshEdit.cpp`.
+
+![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DCatmullClark.jpg)
