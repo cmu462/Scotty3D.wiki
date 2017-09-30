@@ -52,10 +52,10 @@ Notice that we refer to a face as a `FaceCIter` rather than just a `Face`. You c
       HalfEdgeCIter h = v->halfedge();    // get one of the outgoing halfedges of the vertex
       do {
         HalfEdgeCIter h_twin = h->twin(); // get the vertex of the current halfedge
-        VertexCIter v = h_twin->vertex(); // vertex is 'source' of the half edge.
+        VertexCIter vN = h_twin->vertex();// vertex is 'source' of the half edge.
                                           // so h->vertex() is v,
                                           // whereas h_twin->vertex() is the neighbor vertex.
-        cout << v->position << endl;      // print the vertex position
+        cout << vN->position << endl;     // print the vertex position
         h = h_twin->next();               // move to the next outgoing halfedge of the vertex.
       } while(h != v->halfedge());        // keep going until we're back at the beginning
     }
