@@ -32,8 +32,8 @@ Once you've drawn your diagram, simply collect all the elements from the "before
     // ...you fill in the rest!...
     
     // EDGES
-    e1 = h1->edge();
-    e2 = h2->edge();
+    e1 = h5->edge();
+    e2 = h4->edge();
     // ...you fill in the rest!...
     
     // FACES
@@ -55,13 +55,13 @@ Next, update the pointers for all the mesh elements that are affected by the edg
     // HALFEDGES
     h0->next() = h1;
     h0->twin() = h3;
-    h0->vertex() = v3;
+    h0->vertex() = v2;
     h0->edge() = e0;
     h0->face() = f0;
     h1->next() = h2;
     h1->twin() = h7;
-    h1->vertex() = v2;
-    h1->edge() = e2;
+    h1->vertex() = v3;
+    h1->edge() = e3;
     h1->face() = f0;
     // ...you fill in the rest!...
     
@@ -69,14 +69,14 @@ Next, update the pointers for all the mesh elements that are affected by the edg
     h9->next() = h9->next(); // didn't change, but set it anyway!
     h9->twin() = h4;
     h9->vertex() = v1;
-    h9->edge() = e4;
+    h9->edge() = e1;
     h9->face() = h9->face(); // didn't change, but set it anyway!
     
     // VERTICES
     v0->halfedge() = h2;
     v1->halfedge() = h5;
-    v2->halfedge() = h3;
-    v3->halfedge() = h0;
+    v2->halfedge() = h4;
+    v3->halfedge() = h3;
     
     // EDGES
     e0->halfedge() = h0; //...you fill in the rest!...
