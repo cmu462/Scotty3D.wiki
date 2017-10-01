@@ -1,6 +1,6 @@
-We now consider the case of a triangle-triangle edge flip.
-
 [[media/Scotty3DEdgeFlip.png|width=500px]]
+
+We now consider the case of a triangle-triangle edge flip.
 
 #### PHASE 0: Draw a Diagram
 
