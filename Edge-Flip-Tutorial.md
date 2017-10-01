@@ -1,15 +1,14 @@
 Here we provide a step-by-step guide to implementing a simplified version of the _EdgeFlip_ operation for a pair of triangles---the final version, however, must be implemented for general polygons (i.e., any _n_-gon). The basic strategy for implementing the other local operations is quite similar to the procedure outlined below. **Note:** if you're not familiar with C++, you should definitely take a moment to learn about the [standard library class](http://en.cppreference.com/w/cpp/container/vector) `std::vector`, especially the method `push_back()`, which will make it easy to accumulate a list of pointers as you walk around a polygon, vertex, etc.
 
-[[media/edgeFlipBeforeAfter.png]]
-
-**NOTE: This diagram uses a _clockwise_ halfedge convention, while our codebase uses a _counterclockwise_ convention.**
-
-
 We now consider the case of a triangle-triangle edge flip.
 
 #### PHASE 0: Draw a Diagram
 
 Suppose we have a pair of triangles (a,b,c) and (c,b,d). After flipping the edge (b,c), we should now have triangles (a,d,c) and (a,b,d). A good first step for implementing any local mesh operation is to draw a diagram that clearly labels all elements affected by the operation:
+
+[[media/edgeFlipBeforeAfter.png]]
+
+**NOTE: This diagram uses a _clockwise_ halfedge convention, while our codebase uses a _counterclockwise_ convention.**
 
 Here we have drawn a diagram of the region around the edge both before and after the edge operation (in this case, "flip"), labeling each type of element (halfedge, vertex, edge, and face) from zero to the number of elements. It is important to include every element affected by the operation, thinking very carefully about which elements will be affected. If elements are omitted during this phase, everything will break---even if the code written in the two phases is correct! In this example, for instance, we need to remember to include the halfedges "outside" the neighborhood, since their "twin" pointers will be affected.
 
