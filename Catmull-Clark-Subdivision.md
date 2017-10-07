@@ -19,3 +19,5 @@ In other words, the new vertex positions are an "average of averages." (Note tha
 Apart from changing the way vertex positions are computed, there should be no difference in your implementation of linear and Catmull-Clark subdivision.
 
 This step should be implemented in the method `HalfedgeMesh::computeCatmullClarkPositions` in `meshEdit.cpp`.
+
+This subdivision rule **is not** required to support meshes with boundary, unless the implementer wishes to go above and beyond.
