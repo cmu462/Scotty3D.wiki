@@ -77,4 +77,6 @@ It may be useful to ensure `HalfedgeMesh::splitEdge()` will now return an iterat
 
 We recommend implementing this algorithm in stages, e.g., _first_ see if you can correctly update the connectivity, _then_ worry about getting the vertex positions right. Some examples below illustrate the correct behavior of the algorithm.
 
+This subdivision rule **is not** required to support meshes with boundary, unless the implementer wishes to go above and beyond.
+
 ![Loop subdivision examples](media/SubdivisionExamples.png)
