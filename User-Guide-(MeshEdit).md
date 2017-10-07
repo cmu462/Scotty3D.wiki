@@ -158,7 +158,8 @@ that, e.g., flat faces stay flat, and old vertices remain where they were.
 
 [[media/Scotty3DLinearSubdivision.jpg]]
 
-*   **Catmull-Clark subdivision** - Just as with linear subdivision, each
+*   **Catmull-Clark subdivision** - _[Note: this method is for meshes without boundary only!]_ 
+Just as with linear subdivision, each
 polygon is split into quadrilaterals, but this time the vertex positions are
 updated according to the [Catmull-Clark subdivision
 rules](https://en.wikipedia.org/wiki/Catmull_Clark_subdivision_surface),
@@ -166,7 +167,7 @@ ultimately generating a nice rounded surface.
 
 [[media/Scotty3DCatmullClark.jpg]]
 
-*   **Loop subdivision** - _[Note: this method is for triangle meshes only!]_
+*   **Loop subdivision** - _[Note: this method is for triangle meshes without boundary only!]_
 Each triangle is split into four by connecting the edge midpoints. Vertex
 positions are updated according to the [Loop subdivision
 rules](https://en.wikipedia.org/wiki/Loop_subdivision_surface).
