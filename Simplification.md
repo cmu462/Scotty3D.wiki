@@ -142,7 +142,7 @@ As with subdivision, it is critical that you carefully reason about which mesh e
 3.  Compute the new quadric by summing the quadrics at its two endpoints.
 4.  **Remove any edge touching either of its endpoints from the queue.**
 5.  Collapse the edge.
-6.  Set the quadric of the new vertex to the quadric computed in Step 2.
+6.  Set the quadric of the new vertex to the quadric computed in Step 3.
 7.  **Insert any edge touching the new vertex into the queue, creating new edge records for each of them.**
 
 Steps 4 and 7 are highlighted because it is easy to get these steps wrong. For instance, if you collapse the edge first, you may no longer be able to access the edges that need to be removed from the queue.
