@@ -98,14 +98,14 @@ The one final thing we want to think about is performance. At each iteration, we
                      // surface if this edge is collapsed
     };
 
-To initialize an edge record for a given edge, you just have to write
+To initialize the record for a given edge `e`, you just have to write
 
-    EdgeRecord myRecord(e);
+    e->record = EdgeRecord(e);
 
-In other words, you hand it the edge to be initialized. This record in turn gets added to a priority queue, which stores all the halfedges, sorted according to the cost of collapsing them:
+This record in turn gets added to a priority queue, which is always sorted according to the cost of collapsing each edge:
 
-    MutablePriorityQueue queue;
-    queue.insert(e);
+    MutablePriorityQueue<EdgeRecord> queue;
+    queue.insert(e->record);
 
 If we ever want to know what the best edge is to collapse, we can just look at the top of the priority queue:
 
