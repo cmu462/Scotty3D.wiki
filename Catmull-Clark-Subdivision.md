@@ -11,7 +11,7 @@ The only difference between Catmull-Clark and [linear](Linear-Subdivision) subdi
 where _n_ is the degree of vertex _v_ (i.e., the number of faces containing _v_), and
 
 *   _Q_ is the average of all new face position for faces containing _v_,
-*   _R_ is the average of all new edge positions for edges containing _v_, and
+*   _R_ is the average of all original edge midpoints for edges containing _v_, and
 *   _S_ is the original vertex position for vertex _v_.
 
 In other words, the new vertex positions are an "average of averages." (Note that you _will_ need to divide by _n_ _both_ when computing _Q_ and _R_, _and_ when computing the final, weighted value---this is not a typo!)
