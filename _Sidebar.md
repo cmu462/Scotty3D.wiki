@@ -40,7 +40,7 @@
 - [Task 4: Shadow Rays]((Task-4)-Shadow-Rays)
 - [Task 5: Path Tracing]((Step-5)-Path-Tracing)
 - [Task 6: Materials]((Task-6)-Materials)
-- [Task 7: Environment Lights]((Task-7)-Environment-Lighting)
+- [Task 7: Environment Light]((Task-7)-Environment-Lighting)
 
 [Ray-triangle intersection](Ray-Triangle-Intersection)
 [Dielectrics and Transmission](Dielectrics-and-Transmission)
