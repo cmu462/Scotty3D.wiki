@@ -24,7 +24,7 @@ __Tips:__
 
 Much like light in the real world, most of the energy provided by an environment light source is concentrated in the directions toward bright light sources. __Therefore, it makes sense to bias selection of sampled directions towards the directions for which incoming radiance is the greatest.__  In this final task you will implement an importance sampling scheme for environment lights.  For environment lights with large variation in incoming light intensities, good importance sampling will significantly improve the quality of renderings.
 
-The basic idea is that you will assign a probability to each pixel in the environment map based on the total flux passing through the solid angle it represents.  We've written up a [detailed set of notes for you here](Environment-Light-Importance-Sampling).
+The basic idea is that you will assign a probability to each pixel in the environment map based on the total flux passing through the solid angle it represents.  We've written up a [set of notes for you here](Environment-Light-Importance-Sampling).
 
 __Here are a few tips:__
 
