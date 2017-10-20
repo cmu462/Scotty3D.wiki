@@ -1,4 +1,4 @@
-Now that your ray tracer generates camera rays, you need to implement ray-primitive intersection routines for the two primitives in the starter code: triangles and spheres.  This handout will discuss the requirements of intersecting primitives in terms of triangles.
+Now that your ray tracer generates camera rays, we need to be able to answer the core query in ray tracing: "does this ray interesect this object".  Here, you will start by implementing ray-primitive intersection routines against the two primitives in the starter code: triangles and spheres. Later, we will use a BVH to accelerate these queries, but for now we consider an intersection test against a single primitive.
 
 The `Primitive` interface, which implemented by both the `triangle` and `sphere` class, contains two types of intersection routines:
 
