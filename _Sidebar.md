@@ -34,5 +34,7 @@
 ### PathTracer
 [PathTracer Overview](Developer-Manual-(PathTracer))
 
+- [Task 1: Generating Camera Rays]((Task-1)-Generating-Camera-Rays)
+
 ### Animation
 [Animation Overview](Developer-Manual-(Animation))
