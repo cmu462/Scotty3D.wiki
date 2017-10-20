@@ -1,6 +1,6 @@
 PathTrace is (as the name suggests) a simple path tracer that can render pictures with global illumination effects.  The first part of the assignment will focus on providing an efficient implementation of __ray-scene geometry queries__.  In the second half of the assignment you will __add the ability to simulate how light bounces around the scene__, which will allow your renderer to synthesize much higher-quality images.  Much like in MeshEdit, input scenes are defined in COLLADA files, so you can create your own scenes for your scenes to render using free software like [Blender](http://blender.org).)
 
-[[media/dragon_example.png|width=600px]]
+[[media/cornell_classic_6400.png|width=600px]]
 
 Unlike MeshEdit, the code that you will work with for PathTracer is organized in several different source files. Some of the particularly important ones are outlined below. Methods that we expect you to implement are marked with "TODO (PathTracer)", which you may search for.
 
