@@ -21,6 +21,8 @@ There are also two additional fields in the `Ray` structure that can be helpful 
 
 One important detail of the `Ray` structure is that `min_t` and `max_t` are `mutable` fields of the `Ray`.  This means that these fields can be modified by constant member functions such as `Triangle::Intersect()`.  When finding the first intersection of a ray and the scene, you almost certainly want to update the ray's `max_t` value after finding hits with scene geometry.  By bounding the ray as tightly as possible, your ray tracer will be able to avoid unnecessary tests with scene geometry that is known to not be able to result in a closest hit, resulting in higher performance.
 
+---
+
 __Step 1: Intersecting Triangles__
 
 While faster implementations are possible, we recommend you implement ray-triangle intersection using the method described in the [lecture slides](http://15462.courses.cs.cmu.edu/fall2017/lecture/acceleratingqueries). Further details of implementing this method efficiently are given in [these notes](Ray-Triangle-Intersection).
@@ -36,6 +38,8 @@ There are two important details you should be aware of about intersection:
 * When intersection occurs with the back-face of a triangle (the side of the triangle opposite the direction of the normal) you should __return the normal of triangle pointing away from the side of the triangle that was hit.__
 
 Once you've successfully implemented triangle intersection, you will be able to render many of the scenes in the media directory.  However, your ray tracer will be __very slow!__
+
+---
 
 __Step 2: Intersecting Spheres__
 
