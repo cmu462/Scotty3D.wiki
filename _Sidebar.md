@@ -38,6 +38,7 @@
 - [Task 2: Intersecting Primitives]((Task-2)-Intersecting-Primitives)
 - [Task 3: BVH]((Task-3)-Bounding-Volume-Hierarchy)
 - [Task 4: Shadow Rays]((Task-4)-Shadow-Rays)
+- [Task 5: Path Tracing] ((Step-5)-Path-Tracing)
 
 [Ray-triangle intersection](Ray-Triangle-Intersection)
 
