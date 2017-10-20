@@ -14,6 +14,10 @@ The basic structure will be as follows:
 
 Now, Implement `BSDF::sample_f` for diffuse surfaces (`DiffuseBSDF:sample_f`), which randomly samples from the distribution. The implementation of `DiffuseBSDF::f` is already provided to you, and note that there is documentation in `bsdf.h`.
 
+Note that [Task 6]((Task-6)-Materials) contains further discussion of sampling BSDFs, reading ahead may help your understanding.
+
+---
+
 After correctly implementing diffuse BSDF and path tracing, your renderer should be able to make a beautifully lit picture of the Cornell Box with:
 
 ```
