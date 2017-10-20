@@ -34,9 +34,9 @@
 ### PathTracer
 [PathTracer Overview](Developer-Manual-(PathTracer))
 
-- [Task 1: Generating Camera Rays]((Task-1)-Generating-Camera-Rays)
+- [Task 1: Camera Rays]((Task-1)-Generating-Camera-Rays)
 - [Task 2: Intersecting Primitives]((Task-2)-Intersecting-Primitives)
-- [Task 3: Bounding Volume Hierarchy]((Task-3)-Bounding-Volume-Hierarchy)
+- [Task 3: BVH]((Task-3)-Bounding-Volume-Hierarchy)
 - [Task 4: Shadow Rays]((Task-4)-Shadow-Rays)
 
 [Ray-triangle intersection](Ray-Triangle-Intersection)
