@@ -43,7 +43,9 @@
 - [Task 7: Environment Light]((Task-7)-Environment-Lighting)
 
 [Ray-triangle intersection](Ray-Triangle-Intersection)
+
 [Dielectrics and Transmission](Dielectrics-and-Transmission)
+
 [Importance Sampling](Environment-Light-Importance-Sampling)
 
 ### Animation
