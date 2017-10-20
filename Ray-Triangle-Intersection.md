@@ -1,3 +1,5 @@
+TODO: Mathify math
+
 Given a triangle defined by points $\mathrm{p_0}$, $\mathrm{p_1}$ and $\mathrm{p_2}$ and a ray given by its origin $\mathrm{o}$ and direction $\mathrm{d}$, the barycentrics of the hit point as well as the t-value of the hit can be obtained by solving the system:
 
 $$ \begin{bmatrix}\mathrm{e_1} & \mathrm{e}_2 & {-\mathrm{d}}\end{bmatrix}\begin{bmatrix} u \\ v \\ t \end{bmatrix} = \mathrm{s} $$
