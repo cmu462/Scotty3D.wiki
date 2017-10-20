@@ -47,3 +47,4 @@ Pathtracer makes additionally accepts command line options:
 | `-l <INT>` | Number of samples to integrate light from area light sources (default=1, higher numbers decrease noise but increase rendering time) |
 | `-m <INT>` | Maximum ray "depth" (the number of bounces on a ray path before the path is terminated) |
 | `-h`       | Print command line help                  |
+| `-w`  <PATH> |  Run Pathtracer without GUI, save render to PATH |
