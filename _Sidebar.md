@@ -39,8 +39,10 @@
 - [Task 3: BVH]((Task-3)-Bounding-Volume-Hierarchy)
 - [Task 4: Shadow Rays]((Task-4)-Shadow-Rays)
 - [Task 5: Path Tracing]((Step-5)-Path-Tracing)
+- [Task 6: Materials]((Task-6)-Materials)
 
 [Ray-triangle intersection](Ray-Triangle-Intersection)
+[Dielectrics and Transmission](Dielectrics-and-Transmission)
 
 ### Animation
 [Animation Overview](Developer-Manual-(Animation))
