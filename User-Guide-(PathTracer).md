@@ -1,6 +1,6 @@
 Welcome! PathTracer is Scotty3D's realistic, globally illuminated renderer, capable of creating images of complex scenes using path tracing.
 
-[[media/dragon_example.png|width=600px]]
+[[media/cornell_classic_6400.png|width=600px]]
 
 PathTracer is run with the following basic syntax, where the second argument is a path to any COLLADA file
 
