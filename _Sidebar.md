@@ -36,6 +36,7 @@
 
 - [Task 1: Generating Camera Rays]((Task-1)-Generating-Camera-Rays)
 - [Task 2: Intersecting Primitives]((Task-2)-Intersecting-Primitives)
+- [Task 3: Bounding Volume Hierarchy]((Task-3)-Bounding-Volume-Hierarchy)
 
 [Ray-triangle intersection](Ray-Triangle-Intersection)
 
