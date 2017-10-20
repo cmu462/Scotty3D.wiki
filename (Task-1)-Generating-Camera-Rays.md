@@ -10,7 +10,9 @@ __Step 2:__ Implement `Camera::generate_ray()`. This function should return a ra
 
 __Step 3:__ Your implementation of `Pathtracer::raytrace_pixel()` must support supersampling (more than one sample per pixel).  The member `Pathtracer::ns_aa` in the raytracer class gives the number of samples of scene radiance your ray tracer should take per pixel (a.k.a. the number of camera rays per pixel.  Note that `Pathtracer::gridSampler->get_sample()`  provides uniformly distributed random 2D points in the [0-1]^2 box (see the implementation in <i class="icon-file"> </i> *sampler.cpp*).
 
-__Tips:__ Since it'll be hard to know if you camera rays are correct until you implement primitive intersection, we recommend debugging your camera rays by checking what your implementation of `Camera::generate_ray()` does with rays at the center of the screen (0.5, 0.5) and at the corners of the image.
+__Tips:__ 
+- Since it'll be hard to know if you camera rays are correct until you implement primitive intersection, we recommend debugging your camera rays by checking what your implementation of `Camera::generate_ray()` does with rays at the center of the screen (0.5, 0.5) and at the corners of the image.
+- The code can log the results of raytracing for visualization and debugging. To do so, uncomment the `#define ENABLE_RAY_LOGGING 1` near the top of `pathtracer.cpp`. After running the ray tracer, pressing `S` in the Scotty3D gui will show some of the traced rays.
 
 __Extra credit ideas:__
 
