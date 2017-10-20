@@ -42,11 +42,10 @@
 - [Task 6: Materials]((Task-6)-Materials)
 - [Task 7: Environment Light]((Task-7)-Environment-Lighting)
 
-[Ray-triangle intersection](Ray-Triangle-Intersection)
-
-[Dielectrics and Transmission](Dielectrics-and-Transmission)
-
-[Importance Sampling](Environment-Light-Importance-Sampling)
+Notes:
+- [Ray-triangle intersection](Ray-Triangle-Intersection)
+- [Dielectrics and Transmission](Dielectrics-and-Transmission)
+- [Importance Sampling](Environment-Light-Importance-Sampling)
 
 ### Animation
 [Animation Overview](Developer-Manual-(Animation))
