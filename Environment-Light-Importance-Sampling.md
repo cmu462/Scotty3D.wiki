@@ -4,8 +4,8 @@ Summing the fluxes for all pixels, then normalizing the values so that they sum 
 
 The question is now how to sample from this 2D discrete probability distribution. We recommend the following process which reduces the problem to drawing samples from two 1D distributions, each time using the inversion method discussed in class:
 
-Given p([[media/environment_eq_phi.png|height=15px]], [[media/environment_eq_theta.png|height=15px]]) the probability distribution for all pixels, compute the marginal probability distribution p([[media/environment_eq_theta.png|height=15px]]) = [[media/environment_eq6.png|height=15px]] p([[media/environment_eq_phi.png|height=15px]], [[media/environment_eq_theta.png|height=15px]]) for selecting a value from each row of pixels.
-Given for any pixel, compute the conditional probability p([[media/environment_eq_phi.png|height=15px]] | [[media/environment_eq_theta.png|height=15px]]) as [[media/environment_eq7.png|height=15px]].
+Given p([[media/environment_eq_phi.png|height=15px]], [[media/environment_eq_theta.png|height=15px]]) the probability distribution for all pixels, compute the marginal probability distribution p([[media/environment_eq_theta.png|height=15px]]) = [[media/environment_eq6.png|height=30px]] p([[media/environment_eq_phi.png|height=15px]], [[media/environment_eq_theta.png|height=15px]]) for selecting a value from each row of pixels.
+Given for any pixel, compute the conditional probability p([[media/environment_eq_phi.png|height=15px]] | [[media/environment_eq_theta.png|height=15px]]) as [[media/environment_eq7.png|height=30px]].
 Given the marginal distribution for [[media/environment_eq_theta.png|height=15px]] and the conditional distributions p([[media/environment_eq_phi.png|height=15px]]| [[media/environment_eq_theta.png|height=15px]]) for environment map rows, it is easy to select a pixel as follows:
 
 Use the inversion method to first select a "row" of the environment map according to p([[media/environment_eq_theta.png|height=15px]]).
