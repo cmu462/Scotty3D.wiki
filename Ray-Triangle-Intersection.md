@@ -2,21 +2,21 @@ TODO: Mathify math
 
 Given a triangle defined by points $\mathrm{p_0}$, $\mathrm{p_1}$ and $\mathrm{p_2}$ and a ray given by its origin $\mathrm{o}$ and direction $\mathrm{d}$, the barycentrics of the hit point as well as the t-value of the hit can be obtained by solving the system:
 
-[[media/triangle_eq1.png]]
+[[media/triangle_eq1.png|height=100px]]
 
 Where:
 
-[[media/triangle_eq2.png]]
+[[media/triangle_eq2.png|height=100px]]
 
 This system can be solved by Cramer's Rule, yielding:
 
-[[media/triangle_eq3.png]]
+[[media/triangle_eq3.png|height=100px]]
 
 In the above, $\begin{vmatrix} \mathrm{a} & \mathrm{b} & \mathrm{c} \end{vmatrix}$ denotes the determinant of the 3x3 with column vectors $\mathrm{a},\mathrm{b}, \mathrm{c}$.
 
-Note that since the determinant is given by: [[media/triangle_eq4.png]], you can rewrite the above as:
+Note that since the determinant is given by: [[media/triangle_eq4.png|height=35px]], you can rewrite the above as:
 
-[[media/triangle_eq5.png]]
+[[media/triangle_eq5.png|height=100px]]
 
 Of which you should notice a few common subexpressions that, if exploited in an implementation, make computation of t, u, and v substantially more efficient.
 
