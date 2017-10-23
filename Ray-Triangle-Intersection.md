@@ -1,27 +1,25 @@
-TODO: Mathify math
+Given a triangle defined by points _p0_, _p1_ and _p2_ and a ray given by its origin _o_ and direction _d_, the barycentrics of the hit point as well as the t-value of the hit can be obtained by solving the system:
 
-Given a triangle defined by points $\mathrm{p_0}$, $\mathrm{p_1}$ and $\mathrm{p_2}$ and a ray given by its origin $\mathrm{o}$ and direction $\mathrm{d}$, the barycentrics of the hit point as well as the t-value of the hit can be obtained by solving the system:
-
-$$ \begin{bmatrix}\mathrm{e_1} & \mathrm{e}_2 & {-\mathrm{d}}\end{bmatrix}\begin{bmatrix} u \\ v \\ t \end{bmatrix} = \mathrm{s} $$
+[[media/triangle_eq1.png|height=100px]]
 
 Where:
 
-$$ \mathrm{e_1} = \mathrm{p_1} - \mathrm{p_0} \\ \mathrm{e_2} = \mathrm{p_2} - \mathrm{p_0} \\ \mathrm{s} = \mathrm{o} - \mathrm{p_0} $$
+[[media/triangle_eq2.png|height=100px]]
 
 This system can be solved by Cramer's Rule, yielding:
 
-$$ \begin{bmatrix} u \\ v \\ t \end{bmatrix} = \frac{1}{\begin{vmatrix}\mathrm{e_1} & \mathrm{e}_2 & {-\mathrm{d}}\end{vmatrix}}\begin{bmatrix}\begin{vmatrix} \mathrm{s} & \mathrm{e_2} & \mathrm{-d}\end{vmatrix} \\ \begin{vmatrix} \mathrm{e_1} & \mathrm{s} & \mathrm{-d}\end{vmatrix} \\ \begin{vmatrix} \mathrm{e_1} & \mathrm{e_2} & \mathrm{s}\end{vmatrix} \end{bmatrix} $$
+[[media/triangle_eq3.png|height=100px]]
 
-In the above, $\begin{vmatrix} \mathrm{a} & \mathrm{b} & \mathrm{c} \end{vmatrix}$ denotes the determinant of the 3x3 with column vectors $\mathrm{a},\mathrm{b}, \mathrm{c}$.
+In the above, |_a_  _b_  _c_| denotes the determinant of the 3x3 with column vectors _a_,_b_, _c_.
 
-Note that since the determinant is given by: $\begin{vmatrix} \mathrm{a} & \mathrm{b} & \mathrm{c} \end{vmatrix} = (\mathrm{a}\times \mathrm{b}) \cdot \mathrm{c} = (\mathrm{b}\times \mathrm{c}) \cdot \mathrm{a} = (\mathrm{c} \times \mathrm{a}) \cdot \mathrm{b}$, you can rewrite the above as:
+Note that since the determinant is given by: [[media/triangle_eq4.png|height=35px]], you can rewrite the above as:
 
-$$ \begin{bmatrix} u \\ v \\ t \end{bmatrix} = \frac{1}{(\mathrm{e_1} \times \mathrm{d}) \cdot \mathrm{e_2}}\begin{bmatrix} -(\mathrm{s} \times \mathrm{e_2}) \cdot \mathrm{d} \\ (\mathrm{e_1} \times \mathrm{d}) \cdot \mathrm{s} \\ -(\mathrm{s} \times \mathrm{e_2}) \cdot \mathrm{e_1} \end{bmatrix} $$
+[[media/triangle_eq5.png|height=100px]]
 
 Of which you should notice a few common subexpressions that, if exploited in an implementation, make computation of t, u, and v substantially more efficient.
 
 A few final notes and thoughts:
 
-If the denominator $(\mathrm{e_1} \times \mathrm{d}) \cdot \mathrm{e_2}$ is zero, what does that mean about the relationship of the ray and the triangle? Can a triangle with this area be hit by a ray?
-Given $u$ and $v$, how do you know if the ray hits the triangle?
+If the denominator dot((_e1_ x _d_), _e2_) is zero, what does that mean about the relationship of the ray and the triangle? Can a triangle with this area be hit by a ray?
+Given u and v, how do you know if the ray hits the triangle?
 Don't forget that the intersection point on the ray should be within the ray's `min_t` and `max_t` bounds.
