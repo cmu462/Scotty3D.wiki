@@ -1,6 +1,6 @@
 ## Fresnel Equations for a Dielectric
 
-The Fresnel Equations (another link here) describe the amount of reflection from a surface. The description below is an approximation for dielectric materials (materials that don't conduct electricity). In assignment 3 you're asked to implement a glass material, which is a dielectric.
+The [Fresnel Equations](https://en.wikipedia.org/wiki/Fresnel_equations) (another link [here](http://hyperphysics.phy-astr.gsu.edu/hbase/phyopt/freseq.html)) describe the amount of reflection from a surface. The description below is an approximation for [dielectric materials](https://en.wikipedia.org/wiki/Dielectric) (materials that don't conduct electricity). In assignment 3 you're asked to implement a glass material, which is a dielectric.
 
 In the description below, [[media/dielectric_eq1.png|height=15px]] and [[media/dielectric_eq2.png|height=15px]] refer to the index of refraction of the medium containing an incoming ray, and the zenith angle of the ray to the surface of a new medium. [[media/dielectric_eq3.png|height=15px]] and [[media/dielectric_eq4.png|height=15px]] refer to the index of refraction of the new medium and the angle to the surface normal of a transmitted ray.
 
