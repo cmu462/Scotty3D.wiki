@@ -8,7 +8,7 @@ The starter code constructs a valid BVH, but it is a trivial BVH with a single n
 - `BVHNode* l`: left child node
 - `BVHNode* r`: right child node
 
-The `BVHAccel` class maintains an array of all primitives in the BVH (primitives). The fields start and range in the `BVHNode` refer the range of contained primitives in this array.
+The `BVHAccel` class maintains an array of all primitives in the BVH (primitives). The fields start and range in the `BVHNode` refer the range of contained primitives in this array. The primitives in this array are not initially in any particular order, and you will likely want to rearrange the order as you build the BVH.
 
 ## Step 1: BVH Construction
 
