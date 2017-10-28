@@ -12,7 +12,7 @@ __Step 3:__ Your implementation of `Pathtracer::raytrace_pixel()` must support s
 
 __Tips:__ 
 - Since it'll be hard to know if you camera rays are correct until you implement primitive intersection, we recommend debugging your camera rays by checking what your implementation of `Camera::generate_ray()` does with rays at the center of the screen (0.5, 0.5) and at the corners of the image.
-- The code can log the results of raytracing for visualization and debugging. To do so, uncomment the `#define ENABLE_RAY_LOGGING 1` near the top of `pathtracer.cpp`. After running the ray tracer, pressing `S` in the Scotty3D gui will show some of the traced rays.
+- The code can log the results of raytracing for visualization and debugging. To do so, uncomment the `#define ENABLE_RAY_LOGGING 1` near the top of `pathtracer.cpp`. After running the ray tracer, rays will be shown as lines in visualizer. Press `v` to switch to the visualizer, and use `s` to toggle showing rays. A yellow ray indicates that it intersected some primitive (which you will implement soon).
 
 __Extra credit ideas:__
 
