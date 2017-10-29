@@ -14,7 +14,7 @@ Pressing the `R` key toggles display to the rendered output of your ray tracer. 
 
 [[media/cow_render.png|width=600px]]
 
-Pressing `E` returns to the mesh edit mode. Pressing `V` displays the BVH visualizer mode, which will be a helpful visualization tool for examing the bounding volume hierarchy, which is a crucial part of this assignment.
+Pressing `M` returns to the mesh edit mode. Pressing `V` displays the BVH visualizer mode, which will be a helpful visualization tool for examining the bounding volume hierarchy, which is a crucial part of this assignment.
 
 Importantly, both R and V mode depends on correct implementation of triangulation, especially when rendering generic polygon meshes. Without triangulation, generic polygon meshes will not be correctly in both these modes.
 
