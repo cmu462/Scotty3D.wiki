@@ -8,7 +8,9 @@ __Step 1:__ Given the width and height of the screen, and point in screen space,
 
 __Step 2:__ Implement `Camera::generate_ray()`. This function should return a ray __in world space__ that reaches the given sensor sample point.  We recommend that you compute this ray in camera space (where the camera pinhole is at the origin, the camera is looking down the -Z axis, and +Y is at the top of the screen.)  Note that the camera maintains camera-space-to-world space transform `c2w` that will be handy.
 
-__Step 3:__ Your implementation of `Pathtracer::raytrace_pixel()` must support supersampling (more than one sample per pixel).  The member `Pathtracer::ns_aa` in the raytracer class gives the number of samples of scene radiance your ray tracer should take per pixel (a.k.a. the number of camera rays per pixel.  Note that `Pathtracer::gridSampler->get_sample()`  provides uniformly distributed random 2D points in the [0-1]^2 box (see the implementation in <i class="icon-file"> </i> *sampler.cpp*).
+__Step 3:__ Your implementation of `Pathtracer::raytrace_pixel()` must support supersampling (more than one sample per pixel).  The member `Pathtracer::ns_aa` in the raytracer class gives the number of samples of scene radiance your ray tracer should take per pixel (a.k.a. the number of camera rays per pixel.  You should implement `UniformGridSampler2D::gridSampler->get_sample()` (see <i class="icon-file"> </i> *sampler.cpp*), such that it provides uniformly distributed random 2D points in the [0-1]^2 box. Supersampling should be implemented by calling `get_sample()` to provide a randomly chosen point within the pixel.
+
+Once you have implemented `Pathtracer::raytrace_pixel()`, `UniformGridSampler2D::get_sample()` and `Camera::generate_ray()`, you should have a working camera.
 
 __Tips:__ 
 - Since it'll be hard to know if you camera rays are correct until you implement primitive intersection, we recommend debugging your camera rays by checking what your implementation of `Camera::generate_ray()` does with rays at the center of the screen (0.5, 0.5) and at the corners of the image.
