@@ -20,9 +20,9 @@ __Extra credit ideas:__
 
 * Modify the implementation of the camera to simulate a camera with a finite aperture (rather than a pinhole camera).  This will allow your ray tracer to simulate the effect of defocus blur.
 * Write your own `Sampler2D` implementation that generates samples with improved distribution.  Some examples include:
- * Jittered Sampling
- * Multi-jittered sampling
- * N-Rooks (Latin Hypercube) sampling
- * Sobol sequence sampling
- * Halton sequence sampling
- * Hammersley sequence sampling
+  * Jittered Sampling
+  * Multi-jittered sampling
+  * N-Rooks (Latin Hypercube) sampling
+  * Sobol sequence sampling
+  * Halton sequence sampling
+  * Hammersley sequence sampling
