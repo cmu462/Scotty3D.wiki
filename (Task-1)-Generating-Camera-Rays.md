@@ -14,7 +14,7 @@ Once you have implemented `Pathtracer::raytrace_pixel()`, `UniformGridSampler2D:
 
 __Tips:__ 
 - Since it'll be hard to know if you camera rays are correct until you implement primitive intersection, we recommend debugging your camera rays by checking what your implementation of `Camera::generate_ray()` does with rays at the center of the screen (0.5, 0.5) and at the corners of the image.
-- The code can log the results of raytracing for visualization and debugging. To do so, uncomment the `#define ENABLE_RAY_LOGGING 1` near the top of `pathtracer.cpp`. After running the ray tracer, rays will be shown as lines in visualizer. Press `v` to switch to the visualizer, and use `s` to toggle showing rays. A yellow ray indicates that it intersected some primitive (which you will implement soon).
+- The code can log the results of raytracing for visualization and debugging. To do so, uncomment the `#define ENABLE_RAY_LOGGING 1` near the top of `pathtracer.cpp`. After running the ray tracer, rays will be shown as lines in visualizer. Press `v` to switch to the visualizer, and use `s` to toggle showing rays. A yellow ray indicates that it intersected some primitive (which you will implement soon). Be sure to wait for rendering to complete so you see all rays while visualizing, a message is printed to standard output on completion.
 
 __Extra credit ideas:__
 
