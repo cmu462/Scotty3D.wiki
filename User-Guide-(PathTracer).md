@@ -10,7 +10,7 @@ PathTracer is run with the following basic syntax, where the second argument is 
 
 Note that PathTracer exists alongside MeshEdit in Scotty3D! Everything in MeshEdit continues to be available, and we will now use an additional set of commands to interact with PathTracer.
 
-Pressing the `R` key toggles display to the rendered output of your ray tracer. If you press `R` in the starter code, you will see a black screen (You have not implemented your ray tracer yet! ). However, a correct implementation of the assignment will generate a picture of the cow that looks like the one below.
+Pressing the `R` key toggles display to the rendered output of your ray tracer. Rendering is an inherently computationally expensive process that can take anywhere between a second to several hours, depending on the settings and desired quality of the output image. (WARNING: Pressing any other command key while rendering will lead to the rendering process being cancelled!) Also, if you press `R` in the starter code, you will see a black screen (You have not implemented your ray tracer yet! ). However, a correct implementation of the assignment will generate a picture of the cow that looks like the one below.
 
 [[media/cow_render.png|width=600px]]
 
