@@ -14,7 +14,7 @@ The basic structure will be as follows:
 
 Now, Implement `BSDF::sample_f` for diffuse surfaces (`DiffuseBSDF:sample_f`), which randomly samples from the distribution. The implementation of `DiffuseBSDF::f` is already provided to you, and note that there is documentation in `bsdf.h`.
 
-Notes:
+**Notes**:
 - The class `sampler.cpp` contains helper functions for random sampling, which you may use if you desire. The DiffuseBSDF starter code already has a private member `CosineWeightedHemisphereSampler3D sampler`, but you need to implement the corresponding helper in `sampler.cpp` if you want to use it.
 - [Task 6]((Task-6)-Materials) contains further discussion of sampling BSDFs, reading ahead may help your understanding.
 
