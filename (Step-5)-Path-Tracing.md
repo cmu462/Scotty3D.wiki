@@ -21,7 +21,7 @@ Note that [Task 6]((Task-6)-Materials) contains further discussion of sampling B
 After correctly implementing diffuse BSDF and path tracing, your renderer should be able to make a beautifully lit picture of the Cornell Box with:
 
 ```
-    ./scotty3d -s 1024 -m 4 -t 8 ../dae/sky/CBspheres_lambertian.dae
+    ./scotty3d -s 1024 -m 4 -t 8 ../media/pathtracer/advanced/CBspheres_lambertian.dae
 ```
 
 [[media/cornell_lambertian.png|width=600px]]
