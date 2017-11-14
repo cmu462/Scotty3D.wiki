@@ -7,7 +7,7 @@ All of our joints are ball `Joint`s which have a set of 3 rotations around the [
 
 When a joint's parent is rotated, that transformation should be propagated down to all of its children. In the diagram below, [[media/task4_dev_eq_images/0038.png|height=12px]] is the parent of [[media/task4_dev_eq_images/0039.png|height=12px]] and [[media/task4_dev_eq_images/0040.png|height=12px]] is the parent of [[media/task4_dev_eq_images/0041.png|height=12px]]. When a translation of [[media/task4_dev_eq_images/0042.png|height=12px]] and rotation of [[media/task4_dev_eq_images/0043.png|height=16px]] is applied to [[media/task4_dev_eq_images/0044.png|height=12px]], all of the descendants are affected by this transformation as well. Then, [[media/task4_dev_eq_images/0045.png|height=12px]] is rotated by [[media/task4_dev_eq_images/0046.png|height=16px]] which affects itself and [[media/task4_dev_eq_images/0047.png|height=12px]]. Finally, when rotation of [[media/task4_dev_eq_images/0048.png|height=16px]] is applied to [[media/task4_dev_eq_images/0049.png|height=12px]], it only affects itself because it has no children.
 
-<div>![Forward Kinematics](http://15462.courses.cs.cmu.edu/fall2016content/article_images/26_2.jpg)</div>
+[[media/forward_kinematic_diagram.jpg]]
 
 You need to implement these routines in `dynamic_scene/joint.cpp` for forward kinematics.
 
