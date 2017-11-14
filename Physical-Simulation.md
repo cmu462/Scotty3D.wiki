@@ -2,7 +2,7 @@ The next task is to implement an integrator for the (undamped) wave equation acr
 
 We've discussed in class how to calculate the Discrete Laplacian operator, via the _cotan_-formula: [[media/task4_dev_eq_images/0089.png|height=43px]]
 
-<div>![Laplacian On a Triangle Mesh](http://15462.courses.cs.cmu.edu/fall2016content/article_images/26_.jpg)</div>
+[[media/discrete_laplacian.jpg]]
 
 For this task, you should update `Vertex::Laplacian` in `halfedgeMesh.cpp` and `Mesh::forwardEuler` and `Mesh::symplecticEuler` in `dynamic_scene/mesh.cpp`, storing your calculated `u` value in `Vertex::offset` and the calculated `u'` value in `Vertex::velocity`. Be careful about when you update these quantities. Note that since forward Euler is defined to solve a single, first-order differential equation, solving a second-order one will require you to break it up into 2 first order equations and solve each of them with forward Euler.
 
