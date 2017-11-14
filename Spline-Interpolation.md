@@ -4,7 +4,7 @@ As we discussed in class, data points in time can be interpolated by constructin
 
 Recall that a cubic polynomial is a function of the form
 
-[[media/task4_dev_eq_images/0000.png]]
+[[/media/task4_dev_eq_images/0000.png]]
 
 where [[media/task4_dev_eq_images/0001.png]], and [[media/task4_dev_eq_images/0002.png]] are fixed coefficients. However, there are many different ways of specifying a cubic polynomial. In particular, rather than specifying the coefficients directly, we can specify the endpoints and tangents we wish to interpolate. This construction is called the "Hermite form" of the polynomial. In particular, the Hermite form is given by
 
