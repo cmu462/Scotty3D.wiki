@@ -36,7 +36,7 @@ Whenever the timeline is playing, a wave equation is simulated on all meshes in 
 
 There are 2 different integrators that can be used to simulate waves, Forward Euler and Symplectic Euler, and Forward Euler is chosen by default. Forward Euler is a less stable integration approximation, so waves simulated with it may `blow up` and produce unnatural results!
 
-Additionally, different timesteps can be supplied, by using the `+` and `-` keys. Note that larger timesteps will usually lead to less stable results! Different damping factors can also be supplied by using SHIFT + `+` or `-`. A damping factor of 0.0 means there is no damping, and a value of 1.0 won`t propagate any waves, it`ll just smooth the mesh out until its back to its original shape.
+Additionally, different timesteps can be supplied, by using the `+` and `-` keys. Note that larger timesteps will usually lead to less stable results! Different damping factors can also be supplied by using SHIFT + `+` or `-`. A damping factor of 0.0 means there is no damping, and a value of 1.0 won't propagate any waves, it'll just smooth the mesh out until its back to its original shape.
 
 ### KEY COMMANDS
 
