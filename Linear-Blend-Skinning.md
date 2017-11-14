@@ -1,4 +1,3 @@
-
 Now that we have a skeleton set up, we need to link the skeleton to the mesh in order to get the mesh to follow the movements of the skeleton. We will implement linear blend skinning in `Mesh::linearBlendSkinning()`.
 
 ### Task 3a Naive Linear Blend Skinning
