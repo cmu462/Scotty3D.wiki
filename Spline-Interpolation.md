@@ -47,7 +47,7 @@ We then use t1 and t2 as the endpoints of our cubic "piece," and for tangents we
 
 In other words, a reasonable guess for the tangent is given by the difference between neighboring points. (See the Wikipedia and our course slides for more details.)
 
-<div>![Catmull-Rom Spline Interpolation](http://15462.courses.cs.cmu.edu/fall2016content/article_images/26_1.jpg)</div>
+[[media/spline_diagram.jpg]]
 
 This scheme works great if we have two well-defined knots on either side of the query time t. But what happens if we get a query time near the beginning or end of the spline? Or what if the spline contains fewer than four knots? We still have to somehow come up with a reasonable definition for the positions and tangents of the curve at these times. For this assignment, your Catmull-Rom spline interpolation should satisfy the following properties:
 
