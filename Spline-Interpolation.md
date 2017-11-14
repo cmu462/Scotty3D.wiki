@@ -1,4 +1,3 @@
-
 As we discussed in class, data points in time can be interpolated by constructing an approximating piecewise polynomial or spline. In this assignment you will implement a particular kind of spline, called a Catmull-Rom spline. A Catmull-Rom spline is a piecewise cubic spline defined purely in terms of the points it interpolates. It is a popular choice in real animation systems, because the animator does not need to define additional data like tangents, etc. (However, your code may still need to numerically evaluate these tangents after the fact; more on this point later.) All of the methods relevant to spline interpolation can be found in `spline.h` with implementations in `spline.inl`.
 
 ### Task 1a - Hermite Curve over the Unit Interval
@@ -25,7 +24,7 @@ Your first task is to implement the method `Spline::cubicSplineUnitInterval()`, 
 
 Your basic strategy for implementing this routine should be:
 
-*   Evaluate the time, its square, and its cube. (For readability, you may want to make a local copy
+*   Evaluate the time, its square, and its cube (for readability, you may want to make a local copy).
 *   Using these values, as well as the position and tangent values, compute the four basis functions [[media/task4_dev_eq_images/0012.png|height=16px]] and [[media/task4_dev_eq_images/0013.png|height=16px]] of a cubic polynomial in Hermite form. Or, if the user has requested the nth derivative, evaluate the nth derivative of each of the bases.
 *   Finally, combine the endpoint and tangent data using the evaluated bases, and return the result.
 
