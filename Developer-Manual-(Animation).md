@@ -1,3 +1,8 @@
-### Under construction!
+There are four primary components that must be implemented to support Animation functionality.
 
-[[media/construction_with_background.png|width=500px]]
+- Spline Interpolation
+- Skeleton Kinematics
+- Linear Blend Skinning
+- Physical Simulation
+
+Each of these components is described at the linked page, with additional links on the sidebar to the right.
