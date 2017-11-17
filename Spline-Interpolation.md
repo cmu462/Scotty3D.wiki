@@ -32,7 +32,7 @@ Notice that this function is templated on a type T. In C++, a templated class ca
 
 ### Task 1B: Evaluation of a Catmull-Rom spline
 
-The routine from part 1A just defines the interpolated spline between two points, but it general we will want smooth spline interpolants between a long sequence of points. You will now use your solution from part 1A to implement the method `Spline::evaluate()` which evaluates a general Catmull-Rom spline (and possibly one of its derivatives) at the specified time in a sequence of points. Since we now know how to interpolate a pair of endpoints and tangents, the only task remaining is to find the interval closest to the query time, and evaluate its endpoints and tangents.
+The routine from part 1A just defines the interpolated spline between two points, but in general we will want smooth splines between a long sequence of points. You will now use your solution from part 1A to implement the method `Spline::evaluate()` which evaluates a general Catmull-Rom spline (and possibly one of its derivatives) at the specified time in a sequence of points (called "knots"). Since we now know how to interpolate a pair of endpoints and tangents, the only task remaining is to find the interval closest to the query time, and evaluate its endpoints and tangents.
 
 The basic idea behind Catmull-Rom is that for a given time t, we first find the four closest knots at times
 
