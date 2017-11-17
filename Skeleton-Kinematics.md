@@ -12,9 +12,9 @@ You need to implement these routines in `dynamic_scene/joint.cpp` for forward ki
 
 *   Joint::getTransformation()
     Returns the transformation up to the base of this joint (end of its parent joint). `Joint` is a child class of `SceneObject` which has its own version of `getTransformation()` that you can use by calling `SceneObject::getTransformation()`. As explained above, a joint's transformation is accumulated as you traverse the hierarchy of joints. You should traverse upwards from this joint's parent all the way up to the root joint and accumulate their transformations. Also, make sure to apply the mesh's transformation at the end, accessible with `skeleton->mesh->getTransformation()`.
-*   Joint::getBasePosInWorld()
+*   `Joint::getBasePosInWorld()`
     Returns the base position of the joint in world coordinate frame.
-*   Joint::getEndPosInWorld()
+*   `Joint::getEndPosInWorld()`
     Returns the end position of the joint in world coordinate frame.
 
 ### Task 2b - Inverse Kinematics
