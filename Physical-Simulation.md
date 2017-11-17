@@ -9,3 +9,7 @@ For this task, you should update `Vertex::Laplacian` in `halfedgeMesh.cpp` and `
 The next task is to change your intergrators to solve the damped wave equation across a mesh: [[media/task4_dev_eq_images/0090.png|height=16px]] Where we call [[media/task4_dev_eq_images/0091.png|height=14px]] the _damping factor_, which can take on any value between 0 and 1\. You'll notice here that a damping factor of 0 is identical to the undamped case.
 
 Once you've implemented these integrators, you can switch between them with `F` and `S`, change the timestep with `-` and `=`, and the damping factor with `SHIFT/-` and `SHIFT/=`. Be aware that Forward Euler is not numerically stable, so if your solutions blow up then it's the expected behavior.
+
+You may find it easier to initially test this behavior on one of the simpler meshes from `media/meshedit`. The images below show a sample output on `bean.dae` at the 10th and 100th frame of animation, note that the damping factor of 0.01 causes the waves to dissipate. 
+
+[[media/wave_example_01.png]]
