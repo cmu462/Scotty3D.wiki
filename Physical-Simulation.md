@@ -10,6 +10,8 @@ The next task is to change your intergrators to solve the damped wave equation a
 
 Once you've implemented these integrators, you can switch between them with `F` and `S`, change the timestep with `-` and `=`, and the damping factor with `SHIFT/-` and `SHIFT/=`. Be aware that Forward Euler is not numerically stable, so if your solutions blow up then it's the expected behavior.
 
+---
+
 You may find it easier to initially test this behavior on one of the simpler meshes from `media/meshedit`. The images below show a sample output on `bean.dae` at the 10th and 100th frame of animation, note that the damping factor of 0.01 causes the waves to dissipate. 
 
 [[media/wave_example_01.png]]
