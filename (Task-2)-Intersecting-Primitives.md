@@ -43,4 +43,4 @@ Once you've successfully implemented triangle intersection, you will be able to 
 
 __Step 2: Intersecting Spheres__
 
-Please also implement the intersection routines for the `Sphere` class in `sphere.cpp`.  Remember that your intersection tests should respect the ray's `min_t` and `max_t` values.
+Please also implement the intersection routines for the `Sphere` class in `sphere.cpp`.  Remember that your intersection tests should respect the ray's `min_t` and `max_t` values. Because spheres always represent closed surfaces, you should not flip back-facing normals you did with triangles.
