@@ -35,7 +35,7 @@ There are two important details you should be aware of about intersection:
   * `primitive`: a pointer to the primitive  that was hit
   * `bsdf`: a pointer to the surface brdf at the hit point (obtained via `mesh->get_bsdf()`)
 
-* When intersection occurs with the back-face of a triangle (the side of the triangle opposite the direction of the normal) you should __return the normal of triangle pointing away from the side of the triangle that was hit.__
+* When intersection occurs with the back-face of a triangle (the side of the triangle opposite the direction of the normal) you should flip the returned normal to point in that direction. That is, **always return a normal pointing in the direction the ray came from**!
 
 Once you've successfully implemented triangle intersection, you will be able to render many of the scenes in the media directory.  However, your ray tracer will be __very slow!__
 
