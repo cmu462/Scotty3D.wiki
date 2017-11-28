@@ -19,6 +19,12 @@ You need to implement these routines in `dynamic_scene/joint.cpp` for forward ki
 *   `Joint::getEndPosInWorld()`
     Returns the end position of the joint in world coordinate frame.
 
+Once you have implemented these basic kinematics, you should be able to define skeletons, set their positions at a collection of keyframes, and watch the skeleton smoothly interpolate the motion (see the [user guide](User-Guide-(Animation)) for an explanation of the interface). The gif below shows a very hasty demo defining a few joints and interpolating their motion.
+
+[[media/animation_2a_demo.gif|width=500px]]
+
+Note that the skeleton does not yet influence the geometry in the scene -- that will come in Task 3!
+
 ### Task 2b - Inverse Kinematics
 
 #### Single Target IK
