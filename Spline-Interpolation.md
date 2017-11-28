@@ -70,3 +70,5 @@ Internally, a Spline object stores its data in an STL map that maps knot times t
 ### Using the splines
 
 We have not yet defined how to manipulate the motion of scene geometry, so we can't use our splines for animation just yet. After completing task 2a in the next section we will be able to put these splines to work.
+
+<!-- stuff -->
