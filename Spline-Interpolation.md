@@ -71,4 +71,7 @@ Internally, a Spline object stores its data in an STL map that maps knot times t
 
 We have not yet defined how to manipulate the motion of scene geometry, so we can't use our splines for animation just yet. After completing task 2a in the next section we will be able to put these splines to work.
 
-<!-- stuff -->
+<!-- Once you have implemented the functions in spline.inl, you should be able to make simple animations by translating, rotating or scaling the mesh in the scene. The main idea is to:
+* create an initial keyframe by clicking at a point on the white timeline at the bottom of the screen
+* specify the initial location/orientation/scale of your mesh using the controls provided
+* create more keyframes with different mesh locations/orientations/scales and watch the splines smoothly interpolate the movement of your mesh! -->
