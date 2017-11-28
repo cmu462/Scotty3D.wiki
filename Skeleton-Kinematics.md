@@ -23,7 +23,7 @@ Once you have implemented these basic kinematics, you should be able to define s
 
 [[media/animation_2a_demo.gif|width=500px]]
 
-Note that the skeleton does not yet influence the geometry in the scene (which is a cube here) -- that will come in Task 3!
+Note that the skeleton does not yet influence the geometry of the cube in this scene -- that will come in Task 3!
 
 ### Task 2b - Inverse Kinematics
 
