@@ -69,4 +69,4 @@ Internally, a Spline object stores its data in an STL map that maps knot times t
 
 ### Using the splines
 
-Once you have splines implemented, you should be able to move entire objects around the scene at different points on the timeline, and all aspects of it should be smoothly interpolated (e.g. position, rotation and scale)
+We have not yet defined how to manipulate the motion of scene geometry, so we can't use our splines for animation just yet. After completing task 2a in the next section we will be able to put these splines to work.
