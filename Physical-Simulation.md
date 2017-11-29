@@ -15,3 +15,4 @@ Once you've implemented these integrators, you can switch between them with `F` 
 You may find it easier to initially test this behavior on one of the simpler meshes from `media/meshedit`. The images below show a sample output on `bean.dae` at the 10th and 100th frame of animation, note that the damping factor of 0.01 causes the waves to dissipate. 
 
 [[media/wave_example_01.png]]
+[[media/simulation.gif]]
