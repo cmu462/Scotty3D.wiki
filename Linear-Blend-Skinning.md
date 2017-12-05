@@ -20,10 +20,10 @@ Below we have an equation representation. [[media/task4_dev_eq_images/0080.png|h
 
 After you implemented the method in Task 3a, you probably noticed that parts of the mesh that is very far away moves when you move a joint. In part 3b, we will implement a threshold to limit the volume that each joint affects. You should change your code such that when parameter `useCapsuleRadius` is true, you check the distance between the vertex and the closest point on the joint, and if it is more than the joint's capsuleRadius, you do not let that joint affect this vertex.
 
-[[media/skinning_diagram_1.jpg]]
+[[media/animation_3_demo_nothreshold.gif]]
 
-_Naive linear blend skinning affects other parts of the mesh, not just the leg. Also, the leg does not follow the joint exactly because other joints hold it back._
+_Naive linear blend skinning affects other parts of the mesh, not just the arm. Also, the arm does not follow the joint exactly because other joints hold it back._
 
-[[media/skinning_diagram_2.jpg]]
+[[media/animation_3_demo.gif]]
 
 _Linear blend skinning with threshold allows us to better pose our characters._
