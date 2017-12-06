@@ -1,5 +1,7 @@
 The next task is to implement an integrator for the (undamped) wave equation across a mesh: [[media/task4_dev_eq_images/0088.png|height=15px]]
 
+For this part of the assignment, you may assume that the mesh is always a **triangle** mesh.
+
 We've discussed in class how to calculate the Discrete Laplacian operator, via the _cotan_-formula: [[media/task4_dev_eq_images/0089.png|height=43px]]
 
 [[media/discrete_laplacian.jpg]]
