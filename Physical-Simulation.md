@@ -4,6 +4,8 @@ We've discussed in class how to calculate the Discrete Laplacian operator, via t
 
 [[media/discrete_laplacian.jpg]]
 
+There is an additional note for evaluating this cotangent here: [Evaluating cotan](Evaluating-cotan)
+
 For this task, you should update `Vertex::Laplacian` in `halfedgeMesh.cpp` and `Mesh::forwardEuler` and `Mesh::symplecticEuler` in `dynamic_scene/mesh.cpp`, storing your calculated `u` value in `Vertex::offset` and the calculated `u'` value in `Vertex::velocity`. Be careful about when you update these quantities. Note that since forward Euler is defined to solve a single, first-order differential equation, solving a second-order one will require you to break it up into 2 first order equations and solve each of them with forward Euler.
 
 The next task is to change your intergrators to solve the damped wave equation across a mesh: [[media/task4_dev_eq_images/0090.png|height=16px]] Where we call [[media/task4_dev_eq_images/0091.png|height=14px]] the _damping factor_, which can take on any value between 0 and 1\. You'll notice here that a damping factor of 0 is identical to the undamped case.
