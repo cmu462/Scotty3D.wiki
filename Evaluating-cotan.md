@@ -10,4 +10,4 @@ Recall that the dot product is given by [[media/cotan_note/0005.png|height=19px]
 
 [[media/cotan_note/0008.png|height=41px]]
 
-This "dot over cross" expression is thus equivalent to the cotangent of the angle, yet does not require evaluating any trig functions.
+This "dot over cross" expression is thus equivalent to the cotangent of the angle, yet does not require evaluating any trig functions.  It also avoids having to normalize the vectors.
