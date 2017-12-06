@@ -57,4 +57,4 @@ Notes:
 
 Notes:
 - [Generating videos](Generating-Videos)
-- [Evaluating cotan](Cotan-Note)
+- [Evaluating cotan](Evaluating-cotan)
