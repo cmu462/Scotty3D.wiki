@@ -65,6 +65,10 @@ where _K_ is the quadric associated with the edge. Fortunately, _you do not need
     Vector3D b;  // computed by extracting minus the upper-right 3x1 column from the same matrix
     Vector3D x = A.inv() * b; // solve Ax = b for x, by hitting both sides with the inverse of A
 
+However, A might not always be invertible(Consider the case where the mesh is composed of points all on the same plane.)
+Special care must be taken if A is not invertible. In this case, you need to select an optimal point along the original edge. Please read [Garland's paper](http://reports-archive.adm.cs.cmu.edu/anon/1999/CMU-CS-99-105.pdf) on page 62 for more details. 
+
+
 If you're a bit lost at this point, don't worry! There are a lot of details to go through, and we'll summarize everything again in the implementation section. The main idea to keep in mind right now is:
 
 *   we're storing a matrix at every vertex that encodes (roughly) the distance to the surface, and
