@@ -16,7 +16,7 @@ You will need to implement both of these routines. Correctly doing so requires y
 
 There are also two additional fields in the `Ray` structure that can be helpful in accelerating your intersection computations with bounding boxes (see the `BBox` class in `bbox.h`).  You may or may not find these precomputed values helpful in your computations.
 
-* `Ray.inv_d` is a vector holding (1/x, 1/d.y, 1/d.z)
+* `Ray.inv_d` is a vector holding `(1/d.x, 1/d.y, 1/d.z)`
 * `Ray.sign[3]` hold indicators of the sign of each component of the ray's direction.
 
 One important detail of the `Ray` structure is that `min_t` and `max_t` are `mutable` fields of the `Ray`.  This means that these fields can be modified by constant member functions such as `Triangle::Intersect()`.  When finding the first intersection of a ray and the scene, you almost certainly want to update the ray's `max_t` value after finding hits with scene geometry.  By bounding the ray as tightly as possible, your ray tracer will be able to avoid unnecessary tests with scene geometry that is known to not be able to result in a closest hit, resulting in higher performance.
