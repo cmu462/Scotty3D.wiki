@@ -6,6 +6,8 @@ When the number of samples per pixel is 1, you should sample incoming radiance a
 
 Here are some [rough notes](https://drive.google.com/open?id=0B4d7cujZGEBqVnUtaEsxOUI4dTMtUUItOFR1alQ4bmVBbnU0) giving more detail on how to generate camera rays.
 
+This tutorial from [Scratchapixel](https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-generating-camera-rays/generating-camera-rays) also provides a detailed walthrough of what you need to do. 
+
 __Step 1:__ Given the width and height of the screen, and point in screen space, compute the corresponding coordinates of the point in normalized ([0-1]x[0-1]) screen space in `Pathtracer::raytrace_pixel()`.  Pass these coordinates to the camera via `Camera::generate_ray()` in `camera.cpp`.
 
 __Step 2:__ Implement `Camera::generate_ray()`. This function should return a ray __in world space__ that reaches the given sensor sample point.  We recommend that you compute this ray in camera space (where the camera pinhole is at the origin, the camera is looking down the -Z axis, and +Y is at the top of the screen.)  Note that the camera maintains camera-space-to-world space transform `c2w` that will be handy. The `Camera` class stores `vFov` and `hFov` parameters, indicating the vertical and horizontal field of view of the camera.
