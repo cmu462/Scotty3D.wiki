@@ -16,6 +16,8 @@ The parallel and perpendicular terms are given by:
 
 Therefore, for a dielectric material, the fraction of reflected light will be given by [[media/dielectric_eq8.png|height=15px]], and the amount of transmitted light will be given by [[media/dielectric_eq9.png|height=15px]].
 
+Alternatively, you may compute [[media/dielectric_eq8.png|height=15px]] using [Schlick's approximation](https://en.wikipedia.org/wiki/Schlick%27s_approximation).
+
 ## Distribution Function for Transmitted Light
 
 We described the BRDF for perfect specular reflection in class, however we did not discuss the distribution function for transmitted light. Since refraction "spreads" or "condenses" a beam, unlike perfect reflection, the radiance along the ray changes due to a refraction event. In your assignment you should use Snell's Law to compute the direction of refraction rays, and use the following distribution function to compute the radiance of transmitted rays. We refer students to Pharr and Humphries for a derivation based on Snell's Law and the relation [[media/dielectric_eq10.png|height=15px]] (or encourage students to attempt a derivation on their own).
