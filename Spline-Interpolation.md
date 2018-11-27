@@ -59,7 +59,7 @@ Once we have two or more knots, interpolation can be handled using general-purpo
 
 *   Any query time between the first and last knot will have at least one knot "to the left" [[media/task4_dev_eq_images/0018.png|height=19px]] and one "to the right" [[media/task4_dev_eq_images/0019.png|height=19px]].
 *   Suppose we don't have a knot "two to the left" [[media/task4_dev_eq_images/0020.png|height=19px]]. Then we will define a "virtual" knot [[media/task4_dev_eq_images/0021.png|height=19px]]. In other words, we will "mirror" the difference be observe between [[media/task4_dev_eq_images/0022.png|height=16px]] and [[media/task4_dev_eq_images/0023.png|height=16px]] to the other side of [[media/task4_dev_eq_images/0024.png|height=16px]].
-*   Likewise, if we don't have a knot "two to the left" of [[media/task4_dev_eq_images/0025.png|height=19px]], then we will "mirror" the difference to get a "virtual" knot [[media/task4_dev_eq_images/0026.png|height=19px]].
+*   Likewise, if we don't have a knot "two to the right" [[media/task4_dev_eq_images/0025.png|height=19px]], then we will "mirror" the difference to get a "virtual" knot [[media/task4_dev_eq_images/0026.png|height=19px]].
 *   At this point, we have four valid knot values (whether "real" or "virtual"), and can compute our tangents and positions as usual.
 *   These values are then handed off to our subroutine that computes cubic interpolation over the unit interval.
 
