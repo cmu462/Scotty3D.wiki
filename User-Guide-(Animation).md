@@ -60,7 +60,9 @@ Additionally, different timesteps can be supplied, by using the `+` and `-` keys
 | Increase / Decrease Damping Factor for Physical Simulation | `SHIFT + PLUS/MINUS` |
 | Change Simulation to use Forward Euler | `F` |
 | Change Simulation to use Symplectic Euler | `S` |
-| Edit a vertex position | (left-click and drag on vertex) |
+| Edit a joint position | Toggle object transformation mode with `C`, then turn on ghosting with `G`, then click on a joint and use the transform widget to move it |
+| Enable Symmetry | `Shift`+`S` |
+| Change Symmetry Axis | `Shift`+`X`/`Y`/`Z` for X/Y/Z axes |
 | Rotate camera | (left-click and drag on background) |
 | Zoom camera | (mouse wheel) |
 | Dolly (translate) camera | (right-click and drag on background) |
