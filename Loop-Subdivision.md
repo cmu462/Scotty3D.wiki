@@ -1,6 +1,6 @@
 ![](https://15462-s17.github.io/Scotty3D/UserGuide_files/Scotty3DLoopSubdivision.jpg)
 
-Loop subdivision (named after [Charles Loop](http://research.microsoft.com/en-us/um/people/cloop/)) is a standard approximating subdivision scheme for triangle meshes. At a high level, it consists of two basic steps:
+Loop subdivision (named after [Charles Loop](http://charlesloop.com/)) is a standard approximating subdivision scheme for triangle meshes. At a high level, it consists of two basic steps:
 
 1.  Split each triangle into four by connecting edge midpoints (sometimes called "4-1 subdivision").
 2.  Update vertex positions as a particular weighted average of neighboring positions.
