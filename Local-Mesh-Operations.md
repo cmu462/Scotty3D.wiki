@@ -7,7 +7,7 @@ A good recipe for ensuring that all pointers are still valid after a local remes
 3.  For every element in the "modified" picture, set **all** of its pointers -- even if they didn't change. For instance, for each halfedge, make sure to set `next`, `twin`, `vertex`, `edge`, and `face` to the correct values in the new (modified) picture. For each vertex, make sure to set its `halfedge` pointer. Etc. A convenience method `Halfedge::setNeighbors()` has been created for this purpose.
 4.  Deallocate any elements that are no longer used in the modified mesh, which can be done by calling `HalfedgeMesh::deleteVertex()`, `HalfedgeMesh::deleteEdge()`, etc.
 
-The reason for setting all the pointers (and not just the ones that changed) is that it is very easy to miss a pointer, causing your code to crash. Once the code is working, you can remove these unnecessary assignments if you wish -- but remember that [premature optimization is the root of all evil](http://c2.com/cgi/wiki?PrematureOptimization)
+The reason for setting all the pointers (and not just the ones that changed) is that it is very easy to miss a pointer, causing your code to crash. Once the code is working, you can remove these unnecessary assignments if you wish -- but remember that [premature optimization is the root of all evil](http://c2.com/cgi/wiki?PrematureOptimization).
 
 #### Interface with global mesh operations
 
