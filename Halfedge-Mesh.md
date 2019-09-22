@@ -101,4 +101,4 @@ Dark blue regions indicate interior faces, whereas light blue regions indicate v
 
 _Note:_ _the edge degree and face degree of a boundary vertex is not the same!_ Notice, for instance, that vertex v' is contained in three edges but only two interior faces. By convention, `Vertex::degree()` returns the face degree, not the edge degree. The edge degree can be computed by finding the face degree, and adding 1 if the vertex is a boundary vertex.
 
-Please refer to the inline comments for further details about the `HalfedgeMesh` data structure.
+Please refer to the inline comments (e.g. of `src/halfEdgeMesh.h`) for further details about the `HalfedgeMesh` data structure.
