@@ -61,7 +61,7 @@ Where:
 *   [[media/task4_dev_eq_images/0075.png|height=14px]] is the axis of rotation
 *   [[media/task4_dev_eq_images/0076.png|height=16px]] is the vector from the base of joint [[media/task4_dev_eq_images/0077.png|height=14px]] to the end point of the target joint
 
-For a more in-depth derivation of Jacobian transpose (and a look into other inverse kinematics algorithms), please check out [this presentation](https://autorob.org/lectures/autorob_11_ik_jacobian.pdf). (Pages 45-56 in particular)
+For a more in-depth derivation of Jacobian transpose (and a look into other inverse kinematics algorithms), please check out [this presentation](https://web.archive.org/web/20190501035728/https://autorob.org/lectures/autorob_11_ik_jacobian.pdf). (Pages 45-56 in particular)
 
 Now, all of this will work for updating the angle along a single axis, but we have 3 axes to deal with. Luckily, extending it to 3 dimensions isn't very difficult, we just need to update the angle along each axis independently.
 
