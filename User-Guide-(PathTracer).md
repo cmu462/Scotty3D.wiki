@@ -48,3 +48,4 @@ Pathtracer makes additionally accepts command line options:
 | `-m <INT>` | Maximum ray "depth" (the number of bounces on a ray path before the path is terminated) |
 | `-h`       | Print command line help                  |
 | `-w`  <PATH> |  Run Pathtracer without GUI, save render to PATH |
+| `-d <w>x<h>` | When running with the `-w` flag, controls the output resolution.  For example, `-d 800x600` will cause `-w` to output an 800x600 image.  No effect when not using `-w`. |
