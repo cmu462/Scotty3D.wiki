@@ -10,6 +10,10 @@ The starter code constructs a valid BVH, but it is a trivial BVH with a single n
 
 The `BVHAccel` class maintains an array of all primitives in the BVH (primitives). The fields start and range in the `BVHNode` refer the range of contained primitives in this array. The primitives in this array are not initially in any particular order, and you will likely want to rearrange the order as you build the BVH.
 
+## Step 0: Bounding Box Calculation
+
+If you haven't already, implement `Triangle::get_bbox()` in `static_scene/triangle.cpp`.
+
 ## Step 1: BVH Construction
 
 Your job is to construct a BVH using the [Surface Area Heuristic](http://15462.courses.cs.cmu.edu/fall2017/lecture/acceleratingqueries/slide_025) discussed in class. Tree construction should occur when the `BVHAccel` object is constructed. Make sure to implement a destructor to `delete` each of the `BVHnode`s in the BVH.
