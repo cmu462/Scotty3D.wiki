@@ -54,4 +54,3 @@ For example:
 ```
 ./scotty3d -w output.png -d 800x600 -m 4 -t 8 -s 1024 ../media/pathtracer/advanced/CBspheres_lambertian.dae
 ```
-```
