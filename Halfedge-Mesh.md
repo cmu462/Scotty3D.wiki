@@ -23,7 +23,7 @@ In summary, we have the following relationships:
 | Vertex       | halfedge (just one)            |
 | Edge         | halfedge (just one)            |
 | Face         | halfedge (just one)            |
-| Halfedge     | twin, next, vertex, edge, face |
+| Halfedge     | next, twin, vertex, edge, face |
 
 This list emphasizes that it is really the **halfedges** that connect everything up. An easy example is if we want to visit all the vertices of a given face. We can start at the face's halfedge, and follow the "next" pointer until we're back at the beginning. A more interesting example is visiting all the vertices adjacent to a given vertex v. We can start by getting its outgoing halfedge, then its twin, then its next halfedge; this final halfedge will also point out of vertex v, but it will point **toward** a different vertex than the first halfedge. By repeating this process, we can visit all the neighboring vertices:
 
