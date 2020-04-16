@@ -12,7 +12,7 @@ The `BVHAccel` class maintains an array of all primitives in the BVH (primitives
 
 ## Step 1: BVH Construction
 
-Your job is to construct a BVH using the [Surface Area Heuristic](http://15462.courses.cs.cmu.edu/fall2017/lecture/acceleratingqueries/slide_025) discussed in class. Tree construction should occur when the `BVHAccel` object is constructed.
+Your job is to construct a BVH using the [Surface Area Heuristic](http://15462.courses.cs.cmu.edu/fall2017/lecture/acceleratingqueries/slide_025) discussed in class. Tree construction should occur when the `BVHAccel` object is constructed. Make sure to implement a destructor to recursively `delete` the `BVHnode`s in the BVH.
 
 We have implemented a number of tools to help you debug the BVH. Press the `V` key to enter BVH visualization mode. This mode allows you to directly visualize a BVH as shown below. The current BVH node is highlighted in red. Primitives in the left and right subtrees of the current BVH node are rendered in different colors. Press the `<` or `>` keys to descend to child nodes of the mesh. Press `?` to move the parent of the current node.
 
