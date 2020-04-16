@@ -33,7 +33,7 @@ There are two important details you should be aware of about intersection:
   * `t`: the ray's t-value of the hit point
   * `n`: the normal of the surface at the hit point.  This normal should be the interpolated normal (obtained via interpolation of the per-vertex normals according to the barycentric coordinates of the hit point)
   * `primitive`: a pointer to the primitive  that was hit
-  * `bsdf`: a pointer to the surface brdf at the hit point (obtained via `mesh->get_bsdf()`)
+  * `bsdf`: a pointer to the surface BSDF at the hit point (obtained via `mesh->get_bsdf()`)
 
 * When intersection occurs with the back-face of a triangle (the side of the triangle opposite the direction of the normal) you should flip the returned normal to point in that direction. That is, **always return a normal pointing in the direction the ray came from**!
 
