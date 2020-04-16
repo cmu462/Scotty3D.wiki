@@ -2,7 +2,7 @@ Now that your ray tracer generates camera rays, we need to be able to answer the
 
 ---
 
-The `Primitive` interface, which implemented by both the `triangle` and `sphere` class, contains two types of intersection routines:
+The `Primitive` interface, which implemented by both the `triangle` and `sphere` class in `static_scene/`, contains two types of intersection routines:
 
 * `bool Triangle::intersect(const Ray& r)` returns true/false depending on whether ray `r` hits the triangle.
 
