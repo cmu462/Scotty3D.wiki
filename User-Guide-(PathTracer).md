@@ -49,3 +49,9 @@ Pathtracer makes additionally accepts command line options:
 | `-h`       | Print command line help                  |
 | `-w <PATH>` |  Run Pathtracer without GUI, save render to PATH |
 | `-d <w>x<h>` | When running with the `-w` flag, controls the output resolution.  For example, the flag `-d 800x600` will cause `-w` to output an 800x600 image.  No effect when not using `-w`. |
+
+For example:
+```
+./scotty3d -w output.png -d 800x600 -m 4 -t 8 -s 1024 ../media/pathtracer/advanced/CBspheres_lambertian.dae
+```
+```
