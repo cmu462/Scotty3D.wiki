@@ -14,6 +14,8 @@ The `BVHAccel` class maintains an array of all primitives in the BVH (primitives
 
 If you haven't already, implement `Triangle::get_bbox()` in `static_scene/triangle.cpp`.
 
+Also implement `BBox::intersect()` in `bbox.cpp`.
+
 ## Step 1: BVH Construction
 
 Your job is to construct a BVH using the [Surface Area Heuristic](http://15462.courses.cs.cmu.edu/fall2017/lecture/acceleratingqueries/slide_025) discussed in class. Tree construction should occur when the `BVHAccel` object is constructed. Make sure to implement a destructor to `delete` each of the `BVHnode`s in the BVH.
