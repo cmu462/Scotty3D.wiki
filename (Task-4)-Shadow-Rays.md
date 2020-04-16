@@ -1,4 +1,4 @@
-In this task you will modify `Raytracer::trace_ray()` to implement accurate shadows.
+In this task you will modify `Pathtracer::trace_ray()` to implement accurate shadows.
 
 Currently `trace_ray` computes the following:
 
