@@ -21,7 +21,7 @@ Implement the class  `GlassBSDF` which is a glass-like material that both reflec
  * `Implement BSDF::refract()` to add support for refracted ray paths.
  * Use the Fresnel equations to compute the fraction of reflected light and the fraction of transmitted light. Your implementation of
  *  Implement `GlassBSDF::sample_f()`.  Your implementation should use the Fresnel equations to compute the fraction of reflected light and the fraction of transmitted light.  The returned ray sample should be either a reflection ray or a refracted ray, with the probability of which type of ray to use for the current path proportional to the Fresnel reflectance. (e.g., If the Fresnel reflectance is 0.9, then you should generate a reflection ray 90% of the time. __What should the pdf be in this case?__)
- * You should read [the provided notes](Dielectrics-and-Transmission) on the Fresnel equations as well as on how to compute a transmittance BRDF.
+ * You should read [the provided notes](Dielectrics-and-Transmission) on the Fresnel equations as well as on how to compute a transmittance BSDF.
 
 When you are done, you will be able to render images like these:
 [[media/cornell_classic.png|width=600px]]
