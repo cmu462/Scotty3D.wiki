@@ -4,7 +4,7 @@ Currently `trace_ray` computes the following:
 
 * It computes the intersection of ray `r` with the scene.
 * It computes the amount of light arriving at the hit point `hit_p` (the irradiance at the hit point) by integrating radiance from all scene light sources.
-* It computes the radiance reflected from the `hit_p` in the direction of `-r`. (The amount of reflected light is based on the brdf of the surface at the hit point.)
+* It computes the radiance reflected from the `hit_p` in the direction of `-r`. (The amount of reflected light is based on the BSDF of the surface at the hit point.)
 
 Shadows occur when another scene object blocks light emitted from scene light sources towards the hit point (`hit_p`).  Fortunately, determining whether or not a ray of light from a light source to the hit point is occluded by another object is easy given a working ray tracer (which you have at this point!).  __You simply want to know whether a ray originating from the hit point (`p_hit`), and traveling towards the light source (`dir_to_light`) hits any scene geometry before reaching the light (note, the light's distance from the hit point is given by `dist_to_light`).__
 
