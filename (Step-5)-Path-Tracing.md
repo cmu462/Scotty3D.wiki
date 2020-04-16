@@ -35,7 +35,7 @@ Note the time-quality tradeoff here. With these commandline arguments, your path
 
 Here are a few tips:
 
-* The termination probability of paths can be determined based on the [overall throughput](http://15462.courses.cs.cmu.edu/fall2015/lecture/globalillum/slide_044) of the path (you'll likely need to add a field to the `Ray` structure to implement this) or based on the value of the BSDF given `wo` and `wi` in the current step.  Keep in mind that delta function BRDFs can take on values greater than one, so clamping termination probabilities derived from BRDF values to 1 is wise.
+* The termination probability of paths can be determined based on the [overall throughput](http://15462.courses.cs.cmu.edu/fall2015/lecture/globalillum/slide_044) of the path (you'll likely need to add a field to the `Ray` structure to implement this) or based on the value of the BSDF given `wo` and `wi` in the current step.  Keep in mind that delta function BSDFs can take on values greater than one, so clamping termination probabilities derived from BSDF values to 1 is wise.
 
 * To convert a `Spectrum` to a termination probability, we recommend you use the luminance (overall brightness) of the Spectrum, which is available via `Spectrum::illum()`
 
