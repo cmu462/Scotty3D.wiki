@@ -46,6 +46,7 @@ Notes:
 - [Ray-triangle intersection](Ray-Triangle-Intersection)
 - [Dielectrics and Transmission](Dielectrics-and-Transmission)
 - [Importance Sampling](Environment-Light-Importance-Sampling)
+- [Visualization of normals](Visualization-of-normals)
 
 ### Animation
 [Animation Overview](Developer-Manual-(Animation))
