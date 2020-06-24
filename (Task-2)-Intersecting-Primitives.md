@@ -39,6 +39,8 @@ There are two important details you should be aware of about intersection:
 
 Once you've successfully implemented triangle intersection, you will be able to render many of the scenes in the media directory.  However, your ray tracer will be __very slow!__
 
+[Visualization of normals](Visualization-of-normals) may help with debugging.
+
 ---
 
 __Step 2: Intersecting Spheres__
