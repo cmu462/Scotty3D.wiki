@@ -71,6 +71,8 @@ of the vertices in Edit mode.)
 
 [[media/Scotty3DBevel.jpg]]
 
+[[media/Scotty3DBevel_demo.gif]]
+
 There are three possible types of bevels:
 
 *   **VertexBevel** - The selected vertex _v_ is replaced by a face _f_ whose
