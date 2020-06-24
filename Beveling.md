@@ -4,7 +4,7 @@ Here we provide some additional detail about the bevel operations and their impl
 1.  a method that modifies the _connectivity_ of the mesh, creating new beveled elements, and
 2.  a method the updates the _geometry_ of the mesh, insetting and offseting the new vertices according to user input.
 
-The methods that update the connectivity are `HalfedgeMesh::bevelVertex`, `halfedgeMesh::bevelEdge`, and `HalfedgeMesh::bevelFace`. The methods that update geometry are `HalfedgeMesh::bevelVertexComputeNewPositions`, `HalfedgeMesh::bevelEdgeComputeNewPositions`, and `HalfedgeMesh::bevelFaceComputeNewPositions`. The methods for updating connectivity can be implemented following the general strategy outlined in the tutorial above.
+The methods that update the connectivity are `HalfedgeMesh::bevelVertex`, `halfedgeMesh::bevelEdge`, and `HalfedgeMesh::bevelFace`. The methods that update geometry are `HalfedgeMesh::bevelVertexComputeNewPositions`, `HalfedgeMesh::bevelEdgeComputeNewPositions`, and `HalfedgeMesh::bevelFaceComputeNewPositions`. The methods for updating connectivity can be implemented following the general strategy outlined in the tutorial above. **Note that the methods that update geometry will be called repeatedly for the same bevel, in order to adjust positions according to user mouse input. See the gif in the [User Guide](https://github.com/cmu462/Scotty3D/wiki/User-Guide-(MeshEdit)).**
 
 To update the _geometry_ of a beveled element, you are provided with the following data:
 
