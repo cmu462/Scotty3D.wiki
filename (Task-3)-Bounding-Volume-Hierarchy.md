@@ -30,4 +30,4 @@ Another view showing the contents of a lower node in the BVH:
 
 ## Step 2: Ray-BVH Intersection
 
-Implement the ray-BVH intersection routines required by the Primitive interface. You may wish to consider the node visit order optimizations we discussed in class. Once complete, your renderer should be able to render all of the test scenes in a reasonable amount of time.
+Implement the ray-BVH intersection routines required by the Primitive interface. You may wish to consider the node visit order optimizations we discussed in class. Once complete, your renderer should be able to render all of the test scenes in a reasonable amount of time.  [Visualization of normals](Visualization-of-normals) may help with debugging.
